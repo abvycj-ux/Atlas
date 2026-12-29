@@ -1,0 +1,30 @@
+{
+  "name": "atlas-private-library",
+  "version": "0.10.0-rc.1",
+  "license": "MIT",
+  "author": "abvycj-ux",
+  "repository": "github:abvycj-ux/Atlas",
+  "private": true,
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "dev": "npm run build && electron .",
+    "build": "tsc --noEmit && vite build --base=./",
+    "test": "npm run build && node --test tests/*.test.cjs",
+    "portable": "npm run build && node desktop/package.cjs --portable",
+    "package": "npm run build && node desktop/package.cjs"
+  },
+  "dependencies": {
+    "@types/d3-force": "^3.0.10",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "d3-force": "^3.0.1",
+    "electron": "45.8.2",
+    "lucide-react": "^1.96.0",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}
